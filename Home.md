@@ -1,5 +1,6 @@
 Welcome to the staut-YCSB-cpp wiki!
 
+<pre>
 git clone git@github.com:t3suzuki/staut-YCSB-cpp.git
 git clone argobots
 git clone mylib
@@ -20,5 +21,5 @@ python ycsb-cpp.py
 # get copies backup dir to rundir and execute it.
 backup data in mountpoint2/tomoya-s/ycsb-...
 rundir in mountpoint/tomoya-s/ycsb-...
-
+</pre>
 
